@@ -84,3 +84,6 @@ convex/*.js.map
 # churn — see the .js rule above). _generated/ stays exempt (handled above).
 convex/*.d.ts
 convex/*.d.ts.map
+
+# Local /drive contract run logs
+.contract-runs/

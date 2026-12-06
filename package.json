@@ -1,7 +1,7 @@
 {
   "name": "@spinabot/brigade",
   "version": "1.39.2",
-  "description": "Brigade — your personal AI crew",
+  "description": "Brigade \u2014 your personal AI crew",
   "homepage": "https://brigade.spinabot.com",
   "author": "Spinabot <hello@brigade-agent.ai>",
   "license": "MIT",
@@ -219,7 +219,6 @@
     "json5": "^2.2.3",
     "linkedom": "^0.18.12",
     "minimatch": "^10.2.5",
-    "playwright-core": "^1.59.0",
     "pptxgenjs": "^4.0.1",
     "prompts": "^2.4.2",
     "proper-lockfile": "^4.1.2",

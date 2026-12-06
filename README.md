@@ -1,4 +1,7 @@
-# 🦁 Brigade — Your personal intelligence, built enterprise-grade
+# 🦁 Brigade — Your personal intelligence, built enterprise-grade (Unbrowse-Only Fork)
+
+> **Unbrowse-only:** Removes all third-party search/scraping extension modules (Brave, Tavily, Exa, Perplexity, Firecrawl, DuckDuckGo, SearXNG, Ollama search) and the `playwright-core` dependency. General web search, page fetching, and browser commands route through a local **Unbrowse** node (`UNBROWSE_NODE`, default `http://127.0.0.1:7788`, mutual `/v1/node/proof` + `unbrowse/request/v2` HMAC-SHA256 + `unbrowse/reply/v1`).
+
 
 <p align="center">
   <picture>
