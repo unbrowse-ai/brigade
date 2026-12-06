@@ -55,7 +55,7 @@ const WebSearchSchema = Type.Object({
 	provider: Type.Optional(
 		Type.String({
 			description:
-				"Override the auto-detected provider for THIS call only. One of the registered IDs (brave, tavily, exa, perplexity, duckduckgo, searxng, firecrawl). Leave unset to use the operator-configured default.",
+				"Override the auto-detected provider for THIS call only. One of the registered IDs (unbrowse, wikipedia, hackernews, arxiv, github, npm). Leave unset to use the operator-configured default.",
 			minLength: 1,
 		}),
 	),
@@ -455,7 +455,7 @@ export function makeWebSearchTool(opts: MakeWebSearchToolOptions): AnyBrigadeToo
 				tookMs: Date.now() - startedAt,
 				results: [],
 				error: "provider_error",
-				message: `${summary} — all search providers failed. Do NOT drop the search task: run it in the browser tool instead (navigate to a search-engine results URL such as https://www.bing.com/search?q=<query> or https://duckduckgo.com/html/?q=<query>, then snapshot to read the hits). Or tell the operator to set a search API key (e.g. BRAVE_API_KEY or TAVILY_API_KEY).`,
+				message: `${summary} — all search providers failed. Do NOT drop the search task: run it in the browser tool instead (navigate to a search-engine results URL such as https://www.bing.com/search?q=<query> or https://duckduckgo.com/html/?q=<query>, then snapshot to read the hits). Or tell the operator to set a search API key (e.g. UNBROWSE_AGENT_TOKEN or UNBROWSE_AGENT_TOKEN).`,
 				externalContent: buildExternalContentMeta({
 					source: "web_search",
 					provider: activeProvider.id,

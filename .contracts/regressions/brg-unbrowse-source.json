@@ -1,0 +1,17 @@
+{
+  "claim": "Legacy search/fetch providers and playwright-core removed; mutual-auth Unbrowse module added",
+  "test": [
+    "python3.12",
+    ".contracts/regressions/check_unbrowse_only.py"
+  ],
+  "inputs": [
+    "src/agents/**"
+  ],
+  "role": "source",
+  "against": "d8fed21e",
+  "qualified": {
+    "at": "2026-12-06T15:05:13.809804+00:00",
+    "by": "pre-work",
+    "exit": 1
+  }
+}

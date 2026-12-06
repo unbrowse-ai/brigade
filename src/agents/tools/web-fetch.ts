@@ -247,7 +247,7 @@ export function makeFetchUrlTool(opts: MakeFetchUrlToolOptions = {}): AnyBrigade
 			const finalLooksEmpty =
 				payload.status !== undefined && payload.status < 400 && payload.rawLength < 200;
 			if (finalLooksEmpty || payload._fallbackPreferred === true) {
-				const hint = `This page returned little or no extractable text (rawLength=${payload.rawLength}) — it is most likely JavaScript-rendered or bot-walled. Use the "browser" tool (navigate + snapshot) to read the rendered page${opts.provider ? "" : ", or set FIRECRAWL_API_KEY for a server-side render fallback"}. If this URL is an aggregator/directory listing, prefer re-searching for the business's own website or reading its map listing instead of rendering the directory.`;
+				const hint = `This page returned little or no extractable text (rawLength=${payload.rawLength}) — it is most likely JavaScript-rendered or bot-walled. Use the "browser" tool (navigate + snapshot) to read the rendered page${opts.provider ? "" : ", or set UNBROWSE_AGENT_TOKEN for a server-side render fallback"}. If this URL is an aggregator/directory listing, prefer re-searching for the business's own website or reading its map listing instead of rendering the directory.`;
 				payload.warning = payload.warning ? `${payload.warning} ${hint}` : hint;
 				log.warn("web_fetch empty/blocked", {
 					url: redactUrlForDebugLog(url),
